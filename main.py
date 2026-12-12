@@ -1,8 +1,8 @@
 """Writes one loading screen tip about surviving adult life to entry.txt.
 
-The tip borrows a game tutorial's helpful voice for a small public
-indignity everyone has met: waving back at a wave meant for someone behind you.
-The helpful fix turns the mistake into a stretch, so the joke lands on one read.
+The tip borrows a game tutorial's helpful voice for a small social
+indignity every adult has met: it is now far too late to ask a coworker's name.
+The helpful fix is patience on an absurd timescale, so the joke lands on one read.
 """
 
 import os
@@ -13,8 +13,8 @@ MAX_WORDS = 25
 MAX_CHARS = 160
 
 TIP = (
-    "Tip: If you wave back at someone who was waving at the person behind you, "
-    "keep waving until it becomes stretching."
+    "Tip: If it's too late to ask a coworker's name, just wait; "
+    "someone will say it out loud within three to five years."
 )
 
 # A full stop, question or exclamation mark followed by more text starts a

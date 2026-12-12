@@ -6,7 +6,7 @@
 
 One loading screen tip for surviving everyday adult life:
 
-> Tip: If you wave back at someone who was waving at the person behind you, keep waving until it becomes stretching.
+> Tip: If it's too late to ask a coworker's name, just wait; someone will say it out loud within three to five years.
 
 ## Run
 
