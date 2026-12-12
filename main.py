@@ -1,7 +1,8 @@
 """Writes one loading screen tip about surviving adult life to entry.txt.
 
-The tip borrows a game tutorial's helpful voice for a small household law
-everyone has met: the mystery cable's device appears the day after it goes out.
+The tip borrows a game tutorial's helpful voice for a small public
+indignity everyone has met: waving back at a wave meant for someone behind you.
+The helpful fix turns the mistake into a stretch, so the joke lands on one read.
 """
 
 import os
@@ -12,8 +13,8 @@ MAX_WORDS = 25
 MAX_CHARS = 160
 
 TIP = (
-    "Tip: Never throw out a mystery cable; "
-    "the device it belongs to is waiting for the bin truck to leave."
+    "Tip: If you wave back at someone who was waving at the person behind you, "
+    "keep waving until it becomes stretching."
 )
 
 # A full stop, question or exclamation mark followed by more text starts a

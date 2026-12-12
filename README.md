@@ -6,7 +6,7 @@
 
 One loading screen tip for surviving everyday adult life:
 
-> Tip: Never throw out a mystery cable; the device it belongs to is waiting for the bin truck to leave.
+> Tip: If you wave back at someone who was waving at the person behind you, keep waving until it becomes stretching.
 
 ## Run
 
